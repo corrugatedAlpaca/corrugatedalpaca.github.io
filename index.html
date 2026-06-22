@@ -6,20 +6,20 @@
     <title>Delivery Proof Upload</title>
     <style>
         body {
-            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Robot, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
             padding: 20px;
             background-color: #f4f6f9;
             text-align: center;
         }
         .container {
-            max-width:400px;
+            max-width: 400px;
             margin: 0 auto;
             background: white;
             padding: 25px;
             border-radius: 12px;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
         }
-        h2 { color: #333; margin-top:0;}
+        h2 { color: #333; margin-top: 0; }
         input[type="text"], input[type="file"] {
             width: 100%;
             padding: 12px;
@@ -27,8 +27,9 @@
             box-sizing: border-box;
             border: 2px solid #ddd;
             border-radius: 8px;
-            font-size: 16px;
+            font-size: 16px; /* Prevents iOS auto-zoom */
         }
+        /* Custom styled button to replace ugly file input */
         .camera-btn {
             background-color: #007bff;
             color: white;
@@ -59,10 +60,11 @@
             border-radius: 8px;
             display: none;
         }
-        #status { margin-top: 15px; font-weight:bold; }
+        #status { margin-top: 15px; font-weight: bold; }
     </style>
 </head>
 <body>
+
 <div class="container">
     <h2>Delivery Proof</h2>
     
@@ -82,7 +84,7 @@
 
 <script>
     // PASTE YOUR GOOGLE WEB APP URL HERE
-    const WEB_APP_URL = "https://script.google.com/macros/s/AKfycbyEJRitBf7wYbFZnZzjt71mNNNHM18tOzP6Gj4QLXLYrCpzPc25hMSYylL_zt2p-OC4/exec"; 
+    const WEB_APP_URL = "YOUR_SCRIPT_URL_HERE"; 
     
     const photoInput = document.getElementById('photoInput');
     const preview = document.getElementById('preview');
